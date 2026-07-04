@@ -1,0 +1,21 @@
+body {
+	background-color: gray;
+	font-family: Arial, sans-serif;
+}
+
+#listOfThreads {
+	background-color: white;
+	width: 50%;
+	padding: 50px;
+	margin-left: 25%;
+	margin-right: 25%;
+}
+
+.user_label {
+	font-size: 12px;
+}
+
+h4 {
+color: #0930E3;
+text-decoration: underline;
+}
